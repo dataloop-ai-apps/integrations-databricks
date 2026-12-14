@@ -11,7 +11,7 @@
     "Deployed By": "Databricks",
     "Media Type": ["Text"],
     "Application Type": ["Pipeline Node"],
-    "Hub": ["DDOE", "Databricks"]
+    "Hub": ["Dataloop", "Databricks"]
   },
   "codebase": {
     "type": "git",
